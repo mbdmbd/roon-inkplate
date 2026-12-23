@@ -26,6 +26,6 @@
     "node-roon-api-image": "github:roonlabs/node-roon-api-image",
     "node-roon-api-status": "github:roonlabs/node-roon-api-status",
     "node-roon-api-transport": "github:roonlabs/node-roon-api-transport",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   }
 }
